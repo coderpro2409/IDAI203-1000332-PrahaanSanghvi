@@ -42,5 +42,5 @@ Future: sentiment analysis, wearables, calendar sync.
 
 ## Prototype & Screenshots
 
-- Figma: https://www.figma.com/make/j8sXCkMkGHLAcNaMTUtBMb/Scenario-2-Prototype
+- Figma: https://www.figma.com/make/j8sXCkMkGHLAcNaMTUtBMb/Scenario-2-Prototype?p=f&t=GvtBI7Jzob60AXO6-0&fullscreen=1
 - Screenshots in [/screenshots](/screenshots) (Home, Mood, Dashboard, Planner, Journal, Track, Tips)
